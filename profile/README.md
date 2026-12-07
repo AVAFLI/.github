@@ -1,6 +1,16 @@
-# AVAFLI
+<div align="center">
+  <a href="https://avafli.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AVAFLI/.github/main/profile/assets/avafli-logo-DKBG.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AVAFLI/.github/main/profile/assets/avafli-logo-LTBG.svg">
+      <img alt="AVAFLI" src="https://raw.githubusercontent.com/AVAFLI/.github/main/profile/assets/avafli-logo-LTBG.svg" width="360">
+    </picture>
+  </a>
 
-**Make Engagement More Rewarding.**
+  <h3>Make Engagement More Rewarding.</h3>
+
+  <a href="https://avafli.com"><img alt="The Avafli Engagement SDK running in a weather app, a casual game, and a solitaire game: daily streaks, entries, and a winner announcement" src="https://raw.githubusercontent.com/AVAFLI/.github/main/profile/assets/hero-three-phones.png" width="820"></a>
+</div>
 
 ---
 
@@ -31,7 +41,7 @@ We helped power one of the most famous engagement and sweepstakes businesses in 
 | Flutter | [avafli_flutter_sdk](https://github.com/AVAFLI/avafli_flutter_sdk) — Dart · [pub.dev](https://pub.dev/packages/avafli_sdk) |
 | Web | [avafli_web_sdk](https://github.com/AVAFLI/avafli_web_sdk) — TypeScript · [npm](https://www.npmjs.com/package/avafli-sdk) |
 
-**Integrate in minutes:** one `Avafli.configure()` call at app launch. Docs at [winrmedia.com/sdk](https://winrmedia.com/sdk) · [avafli.com](https://avafli.com)
+**Integrate in minutes:** one `Avafli.configure()` call at app launch. Docs at [sdk.avafli.com](https://sdk.avafli.com) · [avafli.com](https://avafli.com)
 
 
 ---
